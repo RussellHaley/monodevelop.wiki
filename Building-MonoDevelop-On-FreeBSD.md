@@ -6,7 +6,7 @@ Okay, from their README.md, the following are dependancies:
  - cmake
  - libssh2
 
-These an all be installed from pkg or ports except monodoc which is now part of mono-tools. It's available on Github from mono but it's also part of the submodules. I left it out and didn't need it yet. mono-addins 1.1 adds gtk-sharp20 and some other dependancies:
+These an all be installed from pkg or ports except monodoc which is now part of mono-tools. mono-tools is available on Github from mono but it's also part of the submodules. I left mono-tools out and didn't need it yet. Mono-addins 1.1 adds gtk-sharp20 and some other dependancies:
 - gtk-sharp20: 2.12.10_3
 - p5-XML-LibXML: 2.0124,1
 - p5-XML-NamespaceSupport: 1.11_1
