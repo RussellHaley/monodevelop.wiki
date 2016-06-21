@@ -17,7 +17,7 @@ These an all be installed from pkg or ports except monodoc which is now part of 
 Undeclared dependancies:
 These are discovered while running the configure script. The list is much longer and we will need to get the whole list from the script output to make our port file work. 
   - automake & autoconf
-    -pkg install automake also gets autoconf
+    - pkg install automake # also gets autoconf
 
   - fhsarp: http://fsharp.org/use/freebsd/
     - pkg install fsharp  #installs 3.1.2.5?
