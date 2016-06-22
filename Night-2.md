@@ -195,3 +195,40 @@ I tried importing the certificates from PC-BSD:
     168 new root certificates were added to your trust store.
     Import process completed.
 
+After successfully importing the root certificates, the build kicked off successfull running gmake. However, the build dies after 39 seconds:
+
+    Errors:
+
+    /usr/home/russellh/Git/monodevelop/main/Main.sln (default targets) ->
+    (Build target) ->
+        /usr/home/russellh/Git/monodevelop/main/external/RefactoringEssentials/RefactoringEssentials/RefactoringEssentials.csproj (default targets) ->
+    /usr/local/lib/mono/4.5/Microsoft.Common.targets (GetReferenceAssemblyPaths target) ->
+
+	    /usr/local/lib/mono/4.5/Microsoft.Common.targets: error : PCL Reference Assemblies not installed.
+
+    /usr/home/russellh/Git/monodevelop/main/Main.sln (default targets) ->
+    (Build target) ->
+    /usr/home/russellh/Git/monodevelop/main/external/fsharpbinding/MonoDevelop.FSharp.Shared/MonoDevelop.FSharp.Shared.fsproj (default targets) ->
+    /usr/local/lib/mono/4.5/Microsoft.FSharp.Targets (CoreCompile target) ->
+
+	    /usr/home/russellh/Git/monodevelop/main/external/fsharpbinding/MonoDevelop.FSharp.Shared/Lexer.fs(173,24): error FS0039: The value, constructor, namespace or type 'tryFindBack' is not defined
+	    /usr/home/russellh/Git/monodevelop/main/external/fsharpbinding/MonoDevelop.FSharp.Shared/Lexer.fs(252,21): error FS0039: The value, constructor, namespace or type 'tryLast' is not defined
+	    /usr/home/russellh/Git/monodevelop/main/external/fsharpbinding/MonoDevelop.FSharp.Shared/FSharpSymbolHelper.fs(13,17): error FS0039: The value, constructor, namespace or type 'distinctBy' is not defined
+	    /usr/home/russellh/Git/monodevelop/main/external/fsharpbinding/MonoDevelop.FSharp.Shared/FSharpSymbolHelper.fs(18,17): error FS0039: The value, constructor, namespace or type 'distinctBy' is not defined
+	    /usr/home/russellh/Git/monodevelop/main/external/fsharpbinding/MonoDevelop.FSharp.Shared/Completions.fs(192,45): error FS0039: The value, constructor, namespace or type 'tryFindIndexBack' is not defined
+
+	    97 Warning(s)
+	    6 Error(s)
+
+    Time Elapsed 00:00:39.4027050
+    Makefile:1100: recipe for target 'sln_build' failed
+    gmake[2]: *** [sln_build] Error 1
+    gmake[2]: Leaving directory '/usr/home/russellh/Git/monodevelop/main'
+    Makefile:657: recipe for target 'all-recursive' failed
+    gmake[1]: *** [all-recursive] Error 1
+    gmake[1]: Leaving directory '/usr/home/russellh/Git/monodevelop/main'
+    Makefile:31: recipe for target 'all-recursive' failed
+    gmake: *** [all-recursive] Error 1
+
+
+Okay, more good progress. I have  a feeling that the fsharp I imported is either too old or too new for the fsharpbinding package. That's it kids.
