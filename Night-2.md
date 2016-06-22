@@ -195,7 +195,11 @@ I tried importing the certificates from PC-BSD:
     168 new root certificates were added to your trust store.
     Import process completed.
 
-After successfully importing the root certificates, the build kicked off successfull running gmake. However, the build dies after 39 seconds:
+After successfully importing the root certificates, the build kicked off from a standard gmake. 
+    
+russellh@prescott:~/Git/monodevelop% gmake
+
+However, the build dies after 39 seconds:
 
     Errors:
 
