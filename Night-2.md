@@ -197,7 +197,7 @@ I tried importing the certificates from PC-BSD:
 
 After successfully importing the root certificates, the build kicked off from a standard gmake. 
     
-russellh@prescott:~/Git/monodevelop% gmake
+    russellh@prescott:~/Git/monodevelop% gmake
 
 However, the build dies after 39 seconds:
 
