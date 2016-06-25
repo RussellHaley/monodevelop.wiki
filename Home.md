@@ -4,5 +4,5 @@ Please note I am running PC-BSD 10.3 for everything.
 
 **Progress Report/TLDR;**
 
-I made good progress and completed the pre-build configuration and was able to kick of the build with gmake. It dies after 39 seconds due to an issue in fsharpbinding. 
+I made good progress and completed the pre-build configuration and was able to kick of the build with gmake. I found out the port of fsharp is woefully out of date and it needs to be built from github. Now I am having issues because "PCL Reference Assemblies not installed.". _Baby steps _
  
